@@ -85,9 +85,9 @@ irm get.scoop.sh -outfile 'install.ps1'
 
 ![](/attachment/PowerShell开发配置指北/116b0eaf841d557ccaf93127d227af9a.png)
 
-官方文档中有很多安装方式，我们这里选择scoop安装，并且后续的所有软件几乎都是通过scoop来安装的，这样做到了软件包管理的统一性。
+官方文档中有很多安装方式，我们这里选择使用 WinGet 安装 Oh My Posh，后续大部分软件仍通过 Scoop 安装。
 
-⚠️：在安装之前，确保关闭了火绒、360等杀毒软件，否则OhMyPosh会被报毒，我的windows defender没有报毒，似乎没事（笑
+⚠️：安装时请保持安全防护开启。如果安全软件报毒，先停止安装，核对安装包是否来自 Oh My Posh 官方文档所列的渠道；如果怀疑是误报，可以提交给安全软件厂商复核。
 
 打开 PowerShell 提示符并运行以下命令：(其实也可以按照官网给的方式来)
 
