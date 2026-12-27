@@ -1,0 +1,1 @@
+import{A as e,D as t,V as n,j as r,z as i}from"./theme.ccLf4Y-Z.js";import{o as a}from"./index3.B7Xy5KAq.js";var o=e({defaults:{"@type":`Course`},resolve(e,t){return e.provider=i(e.provider,t,a,{root:!0}),e},resolveRootNode(e,{find:i}){let a=i(t);return a&&n(e,`provider`,r(a)),e}});export{o as courseResolver};

@@ -1,0 +1,1 @@
+import{A as e}from"./theme.ccLf4Y-Z.js";var t=e({defaults:{"@type":`PostalAddress`}});export{t as addressResolver};

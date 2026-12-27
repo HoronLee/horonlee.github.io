@@ -1,0 +1,1 @@
+import{A as e,z as t}from"./theme.ccLf4Y-Z.js";import{addressResolver as n}from"./index28.6KaS0fZn.js";var r=e({defaults:{"@type":`Place`},resolve(e,r){return typeof e.address!=`string`&&(e.address=t(e.address,r,n)),e}});export{r as placeResolver};
